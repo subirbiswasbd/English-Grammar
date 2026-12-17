@@ -6,13 +6,13 @@ English Grammar in Bangla
       <strong>SUBIR BISWAS</strong>
     </a>
   </p>  <p>
-    <a href="https://subirbiswasbd.github.io/english-grammar-bangla/">
+    <a href="https://subirbiswasbd.github.io/english-grammar/">
       <img src="https://img.shields.io/badge/LIVE-WEBSITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website">
     </a>
     <a href="https://subirbiswasbd.blogspot.com/2026/12/english-grammar-subir-biswas-loading_0334916107.html?m=1">
       <img src="https://img.shields.io/badge/READ-ONLINE-16A34A?style=for-the-badge&logo=blogger&logoColor=white" alt="Read Online">
     </a>
-    <a href="https://github.com/subirbiswasbd/english-grammar-bangla">
+    <a href="https://github.com/subirbiswasbd/english-grammar">
       <img src="https://img.shields.io/badge/SOURCE-CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
     </a>
     <a href="https://drive.google.com/uc?export=download&id=1lKG91p56prTEOuS3To05csbEld_xja9b">
@@ -73,7 +73,7 @@ Exercises| Practice Questions & Examples
 
 🌐 Live Website
 
-<div align="center">  <a href="https://subirbiswasbd.github.io/english-grammar-bangla/">
+<div align="center">  <a href="https://subirbiswasbd.github.io/english-grammar/">
     <img src="https://img.shields.io/badge/OPEN_LIVE_WEBSITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Live Website">
   </a>  <p>ওয়েবসাইটের প্রকাশিত সংস্করণ সরাসরি ব্যবহার করুন।</p></div>📖 Read English Grammar Online
 
