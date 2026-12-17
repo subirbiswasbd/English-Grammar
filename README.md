@@ -1,214 +1,187 @@
-English Grammar in Bangla
+<div align="center">
 
-<div align="center">  <img src="https://img.shields.io/badge/ENGLISH-GRAMMAR-blue?style=for-the-badge&labelColor=111827" alt="English Grammar">  <h3>বাংলা ভাষায় ইংরেজি ব্যাকরণ শেখার একটি সহজ ও পূর্ণাঙ্গ ডিজিটাল রিসোর্স</h3>  <p>
-    <strong>Planned, Compiled & Presented by</strong><br>
-    <a href="https://subirbiswasbd.blogspot.com">
-      <strong>SUBIR BISWAS</strong>
-    </a>
-  </p>  <p>
-    <a href="https://subirbiswasbd.github.io/english-grammar/">
-      <img src="https://img.shields.io/badge/LIVE-WEBSITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website">
-    </a>
-    <a href="https://subirbiswasbd.blogspot.com/2026/12/english-grammar-subir-biswas-loading_0334916107.html?m=1">
-      <img src="https://img.shields.io/badge/READ-ONLINE-16A34A?style=for-the-badge&logo=blogger&logoColor=white" alt="Read Online">
-    </a>
-    <a href="https://github.com/subirbiswasbd/english-grammar">
-      <img src="https://img.shields.io/badge/SOURCE-CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
-    </a>
-    <a href="https://drive.google.com/uc?export=download&id=1lKG91p56prTEOuS3To05csbEld_xja9b">
-      <img src="https://img.shields.io/badge/DOWNLOAD-PDF-B91C1C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download PDF">
-    </a>
-  </p>  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Responsive-Design-16A34A?style=flat-square" alt="Responsive Design"></div>---
+# 📘 English Grammar: বাংলায় সহজ
 
-📘 About The Project | প্রজেক্ট পরিচিতি
+**ইংরেজি গ্রামারের দরকারি নিয়ম, সহজ বাংলায় সাজানো।** Tense, ২১টি Rule, Conditional ও Changing Sentence।
+ওয়েবসাইট ও PDF, মোবাইল আর কম্পিউটার দুটোতেই পড়ার উপযোগী।
 
-English Grammar in Bangla একটি শিক্ষামূলক ওয়েব প্রজেক্ট। বাংলা ভাষাভাষী শিক্ষার্থী ও ইংরেজি ভাষা শিখতে আগ্রহীদের জন্য প্রয়োজনীয় ইংরেজি ব্যাকরণের বিষয়গুলো সহজ, সুন্দর ও ধারাবাহিকভাবে উপস্থাপন করাই এই প্রজেক্টের মূল উদ্দেশ্য।
+<br>
 
-এখানে ব্যাকরণের গুরুত্বপূর্ণ নিয়ম, উদাহরণ, ছক ও অনুশীলনমূলক বিষয়গুলো সাজানো হয়েছে, যাতে শিক্ষার্থীরা সহজে বুঝতে এবং প্রয়োজন অনুযায়ী বিষয়গুলো খুঁজে নিতে পারেন।
+[![Live](https://img.shields.io/badge/🌐_লাইভ_দেখুন-subirbiswasbd.github.io-FF5722?style=for-the-badge)](https://subirbiswasbd.github.io/english-grammar-bangla/)
+[![Blog](https://img.shields.io/badge/📝_ব্লগ-subirbiswasbd.blogspot.com-1d4ed8?style=for-the-badge)](https://subirbiswasbd.blogspot.com)
 
-প্রজেক্টটি আধুনিক ওয়েব প্রযুক্তির মাধ্যমে তৈরি করা হয়েছে। এটি Desktop, Tablet ও Mobile Device-এ ব্যবহারের উপযোগী।
+<br>
 
-✨ Key Features | প্রধান বৈশিষ্ট্য
+![License](https://img.shields.io/badge/License-All_Rights_Reserved-red?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-Single_File-E34F26?style=flat-square&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Responsive](https://img.shields.io/badge/Design-Responsive-0f766e?style=flat-square)
+![Language](https://img.shields.io/badge/ভাষা-বাংলা-006A4E?style=flat-square)
 
-- বাংলা ভাষায় ইংরেজি ব্যাকরণের সহজ ব্যাখ্যা।
-- ইংরেজি ভাষার ১২টি Tense-এর বিস্তারিত ছক।
-- ২১টি গুরুত্বপূর্ণ Grammar Rules।
-- Conditional Sentence-এর নিয়ম ও উদাহরণ।
-- Changing Sentence-এর প্রয়োজনীয় নিয়ম।
-- অনুশীলনের জন্য উদাহরণ ও প্রশ্ন।
-- Search System।
-- Table of Contents।
-- Dark Mode।
-- Font Size Control।
-- Audio Introduction।
-- PDF Version।
-- Responsive Design।
-- Single-file HTML Architecture।
-- Embedded Fonts & Audio Resources।
-- No External Framework Required।
+<br>
 
-📚 Topics Covered | আলোচিত বিষয়
+[✨ বৈশিষ্ট্য](#-বৈশিষ্ট্য) ·
+[📚 বিষয়বস্তু](#-বিষয়বস্তু) ·
+[🚀 দ্রুত শুরু](#-দ্রুত-শুরু) ·
+[🧠 কীভাবে কাজ করে](#-কীভাবে-কাজ-করে) ·
+[👤 লেখক](#-লেখক)
 
-Topic| Description
-Tense| Present, Past & Future Tense
-Tense Chart| 12 Tenses Structure & Usage
-Grammar Rules| 21 Important Grammar Rules
-Conditional Sentence| Rules & Sentence Structure
-Changing Sentence| Sentence Transformation
-Exercises| Practice Questions & Examples
+<br>
 
-🛠️ Technologies Used | ব্যবহৃত প্রযুক্তি
+<img src="docs/preview.png" alt="English Grammar ওয়েবসাইটের স্ক্রিনশট" width="720">
 
-<div align="center">Technology| Purpose
-<img src="https://cdn.simpleicons.org/html5/E34F26" width="28" alt="HTML5"> HTML5| Website Structure
-<img src="https://cdn.simpleicons.org/css3/1572B6" width="28" alt="CSS3"> CSS3| Styling & Responsive Design
-<img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="28" alt="JavaScript"> JavaScript| Interactive Features
-
-</div>প্রজেক্টটি চালানোর জন্য আলাদা কোনো External Framework ইনস্টল করার প্রয়োজন নেই।
+</div>
 
 ---
 
-🌐 Live Website
+## ✨ বৈশিষ্ট্য
 
-<div align="center">  <a href="https://subirbiswasbd.github.io/english-grammar/">
-    <img src="https://img.shields.io/badge/OPEN_LIVE_WEBSITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Live Website">
-  </a>  <p>ওয়েবসাইটের প্রকাশিত সংস্করণ সরাসরি ব্যবহার করুন।</p></div>📖 Read English Grammar Online
+| | বৈশিষ্ট্য | বিবরণ |
+|:-:|---|---|
+| 📱 | **রেসপন্সিভ** | ফোন, ট্যাবলেট ও কম্পিউটারে একই রকম পরিষ্কার দেখায় |
+| 🔍 | **সার্চ ও সূচিপত্র** | যেকোনো নিয়ম খুঁজে নিন, সূচিপত্র থেকে সরাসরি সেখানে যান |
+| 📊 | **Tense চার্ট** | তিন কালের ১২টি Tense এক নজরে |
+| 🌙 | **ডার্ক মোড** | রাতে পড়ার জন্য আরামদায়ক রং |
+| 🔠 | **লেখার আকার** | A− ও A+ বোতামে লেখা ছোট-বড় করা যায় |
+| 🎧 | **অডিও পরিচিতি** | পেজের ভেতরেই বইয়ের পরিচিতির ভয়েস |
+| 📥 | **PDF ডাউনলোড** | এক ক্লিকে পুরো বইয়ের PDF |
+| 📦 | **একটি মাত্র ফাইল** | ফন্ট ও অডিওসহ `index.html`, ইন্টারনেট ছাড়াই চলে |
 
-<div align="center">  <a href="https://subirbiswasbd.blogspot.com/2026/12/english-grammar-subir-biswas-loading_0334916107.html?m=1">
-    <img src="https://img.shields.io/badge/READ_ENGLISH_GRAMMAR_ONLINE-16A34A?style=for-the-badge&logo=blogger&logoColor=white" alt="Read English Grammar Online">
-  </a>  <p>
-    Blogger ওয়েবসাইটে প্রকাশিত সম্পূর্ণ English Grammar বইটি অনলাইনে পড়ুন।
-  </p></div>📄 Download PDF
+---
 
-<div align="center">  <a href="https://drive.google.com/file/d/1lKG91p56prTEOuS3To05csbEld_xja9b/view?usp=drivesdk">
-    <img src="https://img.shields.io/badge/VIEW_PDF-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View PDF">
-  </a>  <a href="https://drive.google.com/uc?export=download&id=1lKG91p56prTEOuS3To05csbEld_xja9b">
-    <img src="https://img.shields.io/badge/DOWNLOAD_PDF-B91C1C?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download PDF">
-  </a>  <p>অফলাইনে পড়াশোনার জন্য PDF সংস্করণ সংগ্রহ করুন।</p></div>---
+## 📚 বিষয়বস্তু
 
-💻 Installation & Usage | ইনস্টলেশন
+| অধ্যায় | বিষয় |
+|:-:|---|
+| ১ | Present Tense |
+| ২ | Past Tense |
+| ৩ | Future Tense ও ১২ Tense চার্ট |
+| ৪ | ২১টি Grammar Rule |
+| ৫ | Conditional Sentence |
+| ৬ | Changing Sentence |
 
-1. Clone the Repository
+প্রতিটি নিয়মের সাথে বাংলা অর্থসহ উদাহরণ আছে। বিভিন্ন অধ্যায়ে ইংরেজিতে অনুবাদের অনুশীলনীও দেওয়া আছে। নিয়মগুলো সম্মানিত **বিভূতি স্যার**-এর পাঠ থেকে নেওয়া।
 
+**ডাউনলোড:** [📄 PDF ডাউনলোড করুন](https://drive.google.com/uc?export=download&id=1lKG91p56prTEOuS3To05csbEld_xja9b)
+
+---
+
+## 🚀 দ্রুত শুরু
+
+### ধাপ ১: ক্লোন করুন
+
+```bash
 git clone https://github.com/subirbiswasbd/english-grammar-bangla.git
-
-2. Navigate to Project Directory
-
 cd english-grammar-bangla
+```
 
-3. Run the Project
+### ধাপ ২: খুলুন
 
-প্রজেক্টের মূল "index.html" ফাইলটি যেকোনো আধুনিক ওয়েব ব্রাউজারে খুলুন।
+`index.html` যেকোনো ব্রাউজারে খুলুন। কোনো ইনস্টল, সার্ভার বা বিল্ড লাগে না।
 
-কোনো অতিরিক্ত Framework বা Package Installation প্রয়োজন নেই।
+### ধাপ ৩ (ঐচ্ছিক): GitHub Pages-এ লাইভ করুন
 
-📰 Embed on Blogger
+1. রেপোর **Settings → Pages** খুলুন
+2. Source: **Deploy from a branch**, Branch: `main`, ফোল্ডার: `/ (root)`
+3. **Save** চাপুন
 
-Blogger ওয়েবসাইটে প্রজেক্টটি Embed করার জন্য নিচের HTML ব্যবহার করুন।
+কয়েক মিনিট পর সাইট চালু হবে: https://subirbiswasbd.github.io/english-grammar-bangla/
 
-<iframe
-  src="https://subirbiswasbd.github.io/english-grammar-bangla/"
-  width="100%"
-  height="800"
-  style="border: 0;"
-  loading="lazy"
-  allowfullscreen>
-</iframe>
+### ধাপ ৪ (ঐচ্ছিক): Blogger-এ বসান
 
-📁 Project Structure
-
-english-grammar-bangla/
-│
-├── index.html
-├── README.md
-├── preview.gif
-│
-└── docs/
-    └── English-Grammar-Subir-Biswas-2026.pdf
-
-«Note: আপনার Repository-তে প্রকৃত ফাইলের নাম ও ফোল্ডারের বিন্যাস অনুযায়ী এই Structure আপডেট করবেন।»
+`blogger/blogger-fullscreen-overlay.txt` ফাইলের পুরো লেখা কপি করে Blogger-এর **HTML ভিউতে** বসান। পেজ ব্লগের উপর পুরো স্ক্রিনে খোলে, উপরের **✕** চাপলে ব্লগে ফেরা যায়। Blogger থিমের CSS-এর কারণে ডিজাইন যাতে না ভাঙে, সেজন্য সরাসরি `index.html` না বসিয়ে এই কোড ব্যবহার করুন।
 
 ---
 
-👨‍💻 About The Author | লেখক পরিচিতি
+## 🧠 কীভাবে কাজ করে
 
-<div align="center">  <a href="https://subirbiswasbd.blogspot.com">
-    <img src="https://img.shields.io/badge/SUBIR_BISWAS-2563EB?style=for-the-badge&labelColor=111827" alt="Subir Biswas">
-  </a>  <h3>সুবীর বিশ্বাস | Subir Biswas</h3>  <p>
-    <strong>Student | Educational Content Creator | Blogger | Technology Enthusiast</strong>
-  </p>  <p><em>Learning, Creating and Sharing Knowledge.</em></p></div>সুবীর বিশ্বাস একজন শিক্ষার্থী ও স্বাধীন ডিজিটাল কনটেন্ট নির্মাতা। শিক্ষা, প্রযুক্তি, ওয়েব ডেভেলপমেন্ট এবং ডিজিটাল প্রকাশনার প্রতি তাঁর বিশেষ আগ্রহ রয়েছে।
+```
+ index.html
+    │
+    ├─► CSS, JavaScript, Hind Siliguri ফন্ট ও অডিও, সব ভেতরে এম্বেড করা
+    │
+    ├─► সরাসরি ব্রাউজারে খুললে ─► সম্পূর্ণ ওয়েবসাইট
+    └─► Blogger-এ বসালে ─► আলাদা iframe-এ খোলে ─► থিমের CSS ডিজাইন নষ্ট করে না
+```
 
-তিনি বর্তমানে গোপালগঞ্জ সরকারি কলেজের রাষ্ট্রবিজ্ঞান বিভাগে অনার্স দ্বিতীয় বর্ষে অধ্যয়নরত।
-
-পড়াশোনার পাশাপাশি তিনি ওয়েব প্রযুক্তি শেখা, শিক্ষামূলক কনটেন্ট তৈরি, ব্লগিং, লেখালেখি, সৃজনশীল ডিজাইন এবং আধুনিক AI-ভিত্তিক প্রযুক্তি নিয়ে কাজ করতে আগ্রহী।
-
-নতুন কিছু শেখা এবং সেই জ্ঞানকে বাস্তব কাজে প্রয়োগ করার মাধ্যমে উপকারী ডিজিটাল প্রজেক্ট তৈরি করাই তাঁর অন্যতম লক্ষ্য।
-
-🎯 Areas of Interest | আগ্রহের ক্ষেত্র
-
-- Web Development — HTML, CSS & JavaScript।
-- Educational Content Creation।
-- Blogging & Digital Publishing।
-- Artificial Intelligence & Modern Technology।
-- Creative Design & Digital Media।
-- Learning New Technologies।
-
-🚀 Current Goals | বর্তমান লক্ষ্য
-
-শিক্ষামূলক ওয়েব রিসোর্স তৈরি, ওয়েব ডেভেলপমেন্টে দক্ষতা বৃদ্ধি, প্রযুক্তির নতুন বিষয় শেখা এবং মানুষের উপকারে আসে এমন ডিজিটাল প্রজেক্ট তৈরি করা।
-
-🔗 Connect With Me | অনলাইন প্রোফাইল
-
-<div align="center">  <a href="https://www.youtube.com/@aispacesubir">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
-  </a>
-  <a href="https://www.tiktok.com/@subirbiswasbd">
-    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok">
-  </a>
-  <a href="https://www.instagram.com/subirbiswasbd">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-  <a href="https://github.com/subirbiswasbd">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://subirbiswasbd.blogspot.com">
-    <img src="https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogger">
-  </a>
-  <a href="https://x.com/subirbiswasbd">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
-  </a></div>---
-
-🙏 Acknowledgements | কৃতজ্ঞতা
-
-এই প্রজেক্টের শিক্ষামূলক বিষয়বস্তু সাজানো ও উপস্থাপনের ক্ষেত্রে শ্রদ্ধেয় বিভূতি স্যারের পাঠদান ও ব্যাখ্যা থেকে কিছু ধারণা গ্রহণ করা হয়েছে।
-
-শিক্ষার্থীদের শেখার সুবিধার্থে বিষয়গুলো সহজ, সুন্দর ও গোছানোভাবে উপস্থাপনের চেষ্টা করা হয়েছে।
-
-© Copyright & Usage Policy | কপিরাইট ও ব্যবহারের শর্ত
-
-© 2026 SUBIR BISWAS। সর্বস্বত্ব সংরক্ষিত।
-
-এই প্রজেক্টের নিজস্ব HTML Design, কাঠামো, বিন্যাস, উপস্থাপনা এবং মৌলিকভাবে তৈরি কনটেন্টের স্বত্বাধিকারী সুবীর বিশ্বাস।
-
-লেখকের পূর্বানুমতি ছাড়া এই প্রজেক্টের সম্পূর্ণ বা উল্লেখযোগ্য অংশ নকল, পুনঃপ্রকাশ, পুনর্বিতরণ কিংবা অন্য কোনো ওয়েবসাইটে নিজের নামে প্রকাশ করা যাবে না।
-
-শিক্ষামূলক ও ব্যক্তিগত অধ্যয়নের প্রয়োজনে এই রিসোর্স ব্যবহার করা যাবে। অন্যত্র ব্যবহার বা উদ্ধৃতির ক্ষেত্রে মূল লেখক ও উৎসের পরিচয় যথাযথভাবে উল্লেখ করতে হবে।
-
-Copyright Owner: "SUBIR BISWAS" (https://subirbiswasbd.blogspot.com)
-
-Official Website:
-https://subirbiswasbd.blogspot.com
+- বাংলা ফন্ট ফাইলের ভেতরেই আছে, তাই যুক্তাক্ষর সব ডিভাইসে ঠিক থাকে
+- কোনো বাইরের লাইব্রেরি বা সার্ভারের ওপর নির্ভরতা নেই
+- অ্যানিমেশন ও ইন্টারঅ্যাকশন সাধারণ JavaScript-এ লেখা
 
 ---
 
-<div align="center">  <h2>SUBIR BISWAS BD</h2>  <p><strong>Learning, Creating and Sharing Knowledge.</strong></p>  <p>শেখা, সৃষ্টি ও জ্ঞান ভাগ করে নেওয়ার প্রত্যয়ে।</p>  <a href="https://subirbiswasbd.blogspot.com">
-    <img src="https://img.shields.io/badge/PERSONAL_WEBSITE-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Personal Website">
-  </a>
-  <a href="https://github.com/subirbiswasbd">
-    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>  <p>
-    <sub>© 2026 SUBIR BISWAS. All Rights Reserved.</sub>
-  </p></div>
+## 📁 ফোল্ডার কাঠামো
+
+```
+.
+├── index.html     # সম্পূর্ণ ওয়েবসাইট
+├── blogger/
+│   └── blogger-fullscreen-overlay.txt   # Blogger HTML ভিউতে বসানোর কোড
+├── docs/
+│   └── preview.png
+├── .gitignore
+├── LICENSE
+└── README.md
+```
+
+---
+
+## ❓ সমস্যা-সমাধান
+
+| সমস্যা | সমাধান |
+|---|---|
+| ফাইল খুললে ফন্ট ভাঙা দেখায় | আপডেট করা ব্রাউজারে খুলুন (Chrome, Firefox, Edge, Safari) |
+| অডিও নিজে থেকে বাজছে না | ব্রাউজার অটোপ্লে আটকায়, প্লে বোতামে চাপ দিন |
+| GitHub Pages-এ ৪০৪ দেখাচ্ছে | Pages চালু করার পর ২-৩ মিনিট অপেক্ষা করুন |
+| Blogger-এ রং বা ফন্ট এলোমেলো | সরাসরি HTML না বসিয়ে Full-Screen Overlay কোড বসান |
+
+---
+
+## 👤 লেখক
+
+<div align="center">
+
+### সুবীর বিশ্বাস
+**Subir Biswas**
+
+*শিক্ষামূলক কনটেন্ট বানিয়ে সবার সাথে শেয়ার করি।*
+
+<br>
+
+[![Website](https://img.shields.io/badge/🌐_Website-subirbiswasbd.blogspot.com-FF5722?style=for-the-badge)](https://subirbiswasbd.blogspot.com)
+
+[![TikTok](https://img.shields.io/badge/TikTok-@subirbiswasbd-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@subirbiswasbd)
+[![Instagram](https://img.shields.io/badge/Instagram-@subirbiswasbd-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/subirbiswasbd)
+[![YouTube](https://img.shields.io/badge/YouTube-@aispacesubir-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@aispacesubir)
+[![X](https://img.shields.io/badge/X-@subirbiswasbd-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/subirbiswasbd)
+[![GitHub](https://img.shields.io/badge/GitHub-subirbiswasbd-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/subirbiswasbd)
+
+</div>
+
+### আমার আরও কাজ
+
+- 🌐 **ব্লগ:** শিক্ষামূলক পোস্ট নিয়মিত আপডেট হয়
+
+বইটি কাজে লাগলে ⭐ **Star** দিন এবং ব্লগ ভিজিট করুন। ধন্যবাদ!
+
+---
+
+## 🤝 মতামত ও অবদান
+
+ভুল পেলে বা নতুন কিছু যোগ করার পরামর্শ থাকলে [**Issue**](../../issues/new) খুলুন।
+সংশোধনের জন্য **Pull Request** পাঠাতে পারেন।
+
+---
+
+## 📄 লাইসেন্স ও ব্যবহারের নিয়ম
+
+- © ২০২৬ সুবীর বিশ্বাস। **সর্বস্বত্ব সংরক্ষিত।**
+- বই, PDF ও ওয়েবসাইটের বিষয়বস্তু পুনর্ব্যবহার বা বিতরণের আগে লেখকের অনুমতি নিন। বিস্তারিত [LICENSE](LICENSE) ফাইলে।
+- এম্বেড করা বাংলা ফন্ট Hind Siliguri আলাদাভাবে SIL Open Font License 1.1-এর অধীনে।
+- ব্যক্তিগতভাবে পড়া ও শেখার জন্য ব্যবহারে কোনো বাধা নেই।
+
+<div align="center">
+
+<sub>বাংলায় তৈরি, বাঙালির জন্য ❤️</sub>
+
+</div>
