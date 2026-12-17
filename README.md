@@ -7,7 +7,6 @@
 
 <br>
 
-[![Live](https://img.shields.io/badge/🌐_লাইভ_দেখুন-subirbiswasbd.github.io-FF5722?style=for-the-badge)](https://subirbiswasbd.github.io/english-grammar-bangla/)
 [![Blog](https://img.shields.io/badge/📝_ব্লগ-subirbiswasbd.blogspot.com-1d4ed8?style=for-the-badge)](https://subirbiswasbd.blogspot.com)
 
 <br>
@@ -25,10 +24,6 @@
 [🚀 দ্রুত শুরু](#-দ্রুত-শুরু) ·
 [🧠 কীভাবে কাজ করে](#-কীভাবে-কাজ-করে) ·
 [👤 লেখক](#-লেখক)
-
-<br>
-
-<img src="docs/preview.png" alt="English Grammar ওয়েবসাইটের স্ক্রিনশট" width="720">
 
 </div>
 
@@ -68,26 +63,15 @@
 
 ## 🚀 দ্রুত শুরু
 
-### ধাপ ১: ক্লোন করুন
+### ধাপ ১: ডাউনলোড করুন
 
-```bash
-git clone https://github.com/subirbiswasbd/english-grammar-bangla.git
-cd english-grammar-bangla
-```
+রেপোর পাতায় সবুজ **Code** বোতাম চেপে **Download ZIP** নিন, তারপর ফাইলগুলো খুলুন।
 
 ### ধাপ ২: খুলুন
 
 `index.html` যেকোনো ব্রাউজারে খুলুন। কোনো ইনস্টল, সার্ভার বা বিল্ড লাগে না।
 
-### ধাপ ৩ (ঐচ্ছিক): GitHub Pages-এ লাইভ করুন
-
-1. রেপোর **Settings → Pages** খুলুন
-2. Source: **Deploy from a branch**, Branch: `main`, ফোল্ডার: `/ (root)`
-3. **Save** চাপুন
-
-কয়েক মিনিট পর সাইট চালু হবে: https://subirbiswasbd.github.io/english-grammar-bangla/
-
-### ধাপ ৪ (ঐচ্ছিক): Blogger-এ বসান
+### ধাপ ৩ (ঐচ্ছিক): Blogger-এ বসান
 
 `blogger/blogger-fullscreen-overlay.txt` ফাইলের পুরো লেখা কপি করে Blogger-এর **HTML ভিউতে** বসান। পেজ ব্লগের উপর পুরো স্ক্রিনে খোলে, উপরের **✕** চাপলে ব্লগে ফেরা যায়। Blogger থিমের CSS-এর কারণে ডিজাইন যাতে না ভাঙে, সেজন্য সরাসরি `index.html` না বসিয়ে এই কোড ব্যবহার করুন।
 
@@ -117,8 +101,6 @@ cd english-grammar-bangla
 ├── index.html     # সম্পূর্ণ ওয়েবসাইট
 ├── blogger/
 │   └── blogger-fullscreen-overlay.txt   # Blogger HTML ভিউতে বসানোর কোড
-├── docs/
-│   └── preview.png
 ├── .gitignore
 ├── LICENSE
 └── README.md
@@ -132,7 +114,6 @@ cd english-grammar-bangla
 |---|---|
 | ফাইল খুললে ফন্ট ভাঙা দেখায় | আপডেট করা ব্রাউজারে খুলুন (Chrome, Firefox, Edge, Safari) |
 | অডিও নিজে থেকে বাজছে না | ব্রাউজার অটোপ্লে আটকায়, প্লে বোতামে চাপ দিন |
-| GitHub Pages-এ ৪০৪ দেখাচ্ছে | Pages চালু করার পর ২-৩ মিনিট অপেক্ষা করুন |
 | Blogger-এ রং বা ফন্ট এলোমেলো | সরাসরি HTML না বসিয়ে Full-Screen Overlay কোড বসান |
 
 ---
@@ -144,7 +125,8 @@ cd english-grammar-bangla
 ### সুবীর বিশ্বাস
 **Subir Biswas**
 
-*শিক্ষামূলক কনটেন্ট বানিয়ে সবার সাথে শেয়ার করি।*
+অনার্স শিক্ষার্থী, রাষ্ট্রবিজ্ঞান বিভাগ · গোপালগঞ্জ সরকারি কলেজ
+সাথে ওয়েব ডেভেলপমেন্ট শিখছি এবং শিক্ষামূলক কনটেন্ট বানাই।
 
 <br>
 
